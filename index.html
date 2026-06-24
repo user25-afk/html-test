@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>로또 번호 생성기</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="machine">
+      <h1>LOTTO 6/45</h1>
+      <p class="sub-text">공들이 빙글빙글 돌다가 버튼을 누르면 번호가 하나씩 나옵니다.</p>
+
+      <div class="draw-area">
+        <div class="glass">
+          <div id="balls" class="balls"></div>
+          <div class="shine"></div>
+        </div>
+
+        <div class="pipe">
+          <div id="rollingBall" class="rolling-ball hidden"></div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="drawBtn">번호 하나 뽑기</button>
+        <button id="resetBtn" class="secondary">초기화</button>
+      </div>
+
+      <div class="result-box">
+        <h2>나온 번호</h2>
+        <div id="result" class="result"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
